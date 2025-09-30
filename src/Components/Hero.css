@@ -1,0 +1,70 @@
+.hero-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    
+    margin-left: 100px;
+    
+    
+    
+    
+}
+.hero-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 400px;
+    
+}
+h1{
+    font-size: 65px;
+    font-weight: bolder;
+}
+p{
+    padding: 10px;
+}
+.hero-btn{
+    padding:10px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 25px;
+}
+
+
+.hero-image{
+    margin-top: 50px;
+    padding-left: 150px;
+    margin-right: 5px;
+}
+.hero-shopping{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+    
+
+}
+.brand-icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 30px;
+    padding: 10px;
+    
+}
+.secondary-btn{
+    background-color: transparent;
+    color: black;
+    font-weight: bold;
+    font-size: 15px;
+    border: 1px solid gray;
+}
+
